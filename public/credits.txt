@@ -1,0 +1,56 @@
+Crédits photos — Lagune Habitat (démo)
+Toutes les photos proviennent d'Unsplash (licence Unsplash : usage libre, commercial compris, sans attribution obligatoire).
+Elles illustrent des biens fictifs et ne représentent pas de biens réels à Cotonou.
+
+ext-villa-pool-modern https://images.unsplash.com/photo-1613490493576-7fde63acd811
+ext-villa-white-pool https://images.unsplash.com/photo-1613977257363-707ba9348227
+ext-villa-palms https://images.unsplash.com/photo-1564013799919-ab600027ffc6
+ext-villa-palm-white https://images.unsplash.com/photo-1512917774080-9991f1c4c750
+ext-villa-cube https://images.unsplash.com/photo-1600596542815-ffad4c1539a9
+ext-villa-terrace https://images.unsplash.com/photo-1602343168117-bb8ffe3e2e9f
+ext-house-pool https://images.unsplash.com/photo-1580587771525-78b9dba3b914
+ext-pool-house https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf
+ext-house-white https://images.unsplash.com/photo-1523217582562-09d0def993a6
+ext-house-modern https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde
+ext-house-facade https://images.unsplash.com/photo-1600563438938-a9a27216b4f5
+ext-house-trees https://images.unsplash.com/photo-1600585154340-be6161a56a0c
+ext-house-dark https://images.unsplash.com/photo-1600585154526-990dced4db0d
+ext-apartments https://images.unsplash.com/photo-1545324418-cc1a3fa10c00
+int-pool-view https://images.unsplash.com/photo-1600573472550-8090b5e0745e
+liv-plants https://images.unsplash.com/photo-1502672260266-1c1ef2d93688
+liv-blue-sofa https://images.unsplash.com/photo-1493809842364-78817add7ffb
+liv-open https://images.unsplash.com/photo-1522708323590-d24dbb6b0267
+liv-leather https://images.unsplash.com/photo-1554995207-c18c203602cb
+liv-bright https://images.unsplash.com/photo-1560448204-e02f11c3d0e2
+liv-dining https://images.unsplash.com/photo-1560185007-cde436f6a4d0
+liv-grey https://images.unsplash.com/photo-1600121848594-d8644e57abab
+liv-warm https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
+liv-loft https://images.unsplash.com/photo-1600607687939-ce8a6c25118c
+liv-yellow-chair https://images.unsplash.com/photo-1586023492125-27b2c045efd7
+liv-classic https://images.unsplash.com/photo-1598928506311-c55ded91a20c
+liv-white https://images.unsplash.com/photo-1613545325278-f24b0cae1224
+liv-green-wall https://images.unsplash.com/photo-1615873968403-89e068629265
+liv-earth https://images.unsplash.com/photo-1618221195710-dd6b41faaea6
+liv-rattan https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e
+liv-cosy https://images.unsplash.com/photo-1622866306950-81d17097d458
+liv-minimal https://images.unsplash.com/photo-1513694203232-719a280e022f
+dining-green https://images.unsplash.com/photo-1617806118233-18e1de247200
+kit-white https://images.unsplash.com/photo-1484154218962-a197022b5858
+kit-island https://images.unsplash.com/photo-1507089947368-19c1da9775ae
+kit-shelves https://images.unsplash.com/photo-1600489000022-c2086d79f9d4
+kit-wood https://images.unsplash.com/photo-1600585152220-90363fe7e115
+bed-classic https://images.unsplash.com/photo-1505693416388-ac5ce068fe85
+bed-orange https://images.unsplash.com/photo-1540518614846-7eded433c457
+bed-large https://images.unsplash.com/photo-1560185893-a55cbc8c57e8
+bed-white https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf
+bed-grey https://images.unsplash.com/photo-1600607687644-c7171b42498f
+bed-boho https://images.unsplash.com/photo-1615874959474-d609969a20ed
+bed-luxe https://images.unsplash.com/photo-1616594039964-ae9021a400a0
+bed-hotel https://images.unsplash.com/photo-1631049307264-da0ec9d70304
+bath-plants https://images.unsplash.com/photo-1552321554-5fefe8c9ef14
+bath-glass https://images.unsplash.com/photo-1584622650111-993a426fbf0a
+bath-modern https://images.unsplash.com/photo-1600566752355-35792bedcfea
+office-open https://images.unsplash.com/photo-1497366216548-37526070297c
+office-glass https://images.unsplash.com/photo-1497366811353-6870744d04b2
+beach-fidjrosse https://images.unsplash.com/photo-1507525428034-b723cf961d3e
+beach-palms https://images.unsplash.com/photo-1519046904884-53103b34b206
